@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Software Design and Engineering | Kyle Eastepp</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header>
+        <h1>Software Design and Engineering</h1>
+        <p>Enhancement One | Travlr Getaways</p>
+    </header>
+
+    <nav aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="code-review.html">Code Review</a>
+        <a href="software-engineering.html" aria-current="page">Software Engineering</a>
+        <a href="algorithms.html">Algorithms</a>
+        <a href="databases.html">Databases</a>
+        <a href="artifacts.html">Project Files</a>
+    </nav>
+
+    <main>
+        <section>
+            <h2>Enhancement Overview</h2>
+
+            <p><strong>Artifact:</strong> Travlr Getaways</p>
+            <p><strong>Original Course:</strong> CS 465 - Full Stack Development</p>
+            <p><strong>Enhancement:</strong> Trip Duplication and Application Reliability</p>
+            <p><strong>Technologies:</strong> MongoDB, Express.js, Angular, Node.js, Postman</p>
+
+            <h3>Key Improvements</h3>
+
+            <ul>
+                <li>Implemented a Duplicate Trip feature.</li>
+                <li>Reused existing components and services.</li>
+                <li>Improved frontend and backend input validation.</li>
+                <li>Enforced unique trip codes at the database level.</li>
+                <li>Improved API error handling and tested authorization.</li>
+            </ul>
+
+            <a class="button" href="artifacts.html">View Project Files</a>
+        </section>
+
+        <section>
+            <h2>Artifact Description</h2>
+
+            <p>
+                The artifact I selected for this enhancement is the Travlr Getaways
+                web application, which I originally developed during CS 465:
+                Full Stack Development. The application was created in 2026 as
+                part of my coursework and uses the MEAN stack, which includes
+                MongoDB, Express.js, Angular, and Node.js. Travlr Getaways
+                provides a public-facing travel website and an administrative
+                interface that allows authorized users to manage trip information.
+                The original application supported creating, viewing, editing,
+                and deleting trips, along with user authentication to protect
+                administrative functions. For this enhancement, I focused on
+                improving the administrative interface by adding a feature that
+                allows users to duplicate an existing trip. This gave me an
+                opportunity to build on an application I was already familiar
+                with while demonstrating additional skills in software design,
+                frontend and backend development, and data validation.
+            </p>
+        </section>
+
+        <section>
+            <h2>Justification for Inclusion in the ePortfolio</h2>
+
+            <p>
+                I selected Travlr Getaways for my ePortfolio because it
+                demonstrates my ability to work with a full-stack application
+                rather than focusing on a single programming language or
+                component. The original project required me to connect an
+                Angular administrative interface with a Node.js and Express
+                backend and a MongoDB database. Although the application
+                already supported basic trip management, I saw an opportunity
+                to improve its usability by adding a Duplicate Trip feature.
+                This enhancement allows an administrator to select an existing
+                trip, automatically populate a new trip form with its
+                information, and save the duplicate using a new trip code.
+                It reduces repetitive data entry while preserving the original
+                trip record.
+            </p>
+
+            <p>
+                This enhancement demonstrates my growth in software engineering
+                because it required changes across multiple parts of the
+                application while maintaining the existing functionality.
+                I reused the application's trip creation service, implemented
+                Angular navigation state to transfer trip information between
+                components, and added validation to prevent invalid prices and
+                duplicate trip codes. I also improved backend error handling
+                and implemented a unique MongoDB index to protect data
+                integrity. These changes demonstrate my ability to evaluate
+                an existing design, identify practical improvements, and
+                implement solutions that consider usability, maintainability,
+                and security. I believe this makes Travlr Getaways a strong
+                example of the skills I have developed throughout the
+                Computer Science program.
+            </p>
+        </section>
+
+        <section>
+            <h2>Course Outcomes</h2>
+
+            <p>
+                In my Module One enhancement plan, I identified Course Outcomes
+                3, 4, and 5 as the primary outcomes I wanted to demonstrate
+                through the software design and engineering enhancement.
+                I believe I made meaningful progress toward all three outcomes.
+                For Outcome 3, I evaluated the existing application's structure
+                and designed a solution that reused its trip creation
+                functionality rather than introducing unnecessary duplicate
+                code. This required me to consider how information moves
+                between Angular components, how the backend processes requests,
+                and how to preserve the integrity of existing trip records.
+                For Outcome 4, I applied software development tools and
+                practices to implement and test a functional improvement
+                across the frontend, backend, and database. The completed
+                Duplicate Trip feature provides practical value by simplifying
+                an administrative task and reducing repetitive data entry.
+            </p>
+
+            <p>
+                For Outcome 5, I strengthened the application's security and
+                data integrity by implementing additional input validation,
+                improving API error responses, and enforcing unique trip codes
+                at the database level. Testing the application with invalid
+                prices, duplicate codes, and unauthorized requests helped me
+                better understand why security controls should be implemented
+                on the server rather than relying only on frontend validation.
+                I do not currently plan to change my overall outcome-coverage
+                strategy because the remaining enhancements involving
+                algorithms, data structures, and database functionality will
+                provide additional opportunities to demonstrate these skills.
+                However, this enhancement reinforced the importance of
+                incorporating security and validation throughout the
+                development process rather than treating them as separate tasks.
+            </p>
+        </section>
+
+        <section>
+            <h2>Reflection on the Enhancement Process</h2>
+
+            <p>
+                Enhancing the Travlr Getaways application helped me better
+                understand how the different components of a full-stack
+                application work together. Although I had already developed
+                the original application in CS 465, adding new functionality
+                required me to revisit the existing code and understand how
+                information moves between the Angular interface, Express API,
+                and MongoDB database. One of the first challenges I encountered
+                involved passing the selected trip information to the Add Trip
+                component. My initial approach did not populate the form as
+                expected, so I had to investigate how Angular handles navigation
+                state and adjust the implementation. This experience reinforced
+                the importance of understanding the framework rather than
+                simply writing code that appears correct. I also learned the
+                value of reusing existing functionality because adapting the
+                Add Trip form allowed me to implement duplication without
+                creating an entirely separate process to maintain.
+            </p>
+
+            <p>
+                Another important lesson involved validation and security.
+                Initially, I focused on making the feature work from the user's
+                perspective, but testing demonstrated why frontend validation
+                alone is insufficient. Using Postman, I was able to test
+                requests independently of Angular and verify how the backend
+                responded to invalid prices, duplicate trip codes, and missing
+                authentication. I also discovered that defining a field as
+                unique in the MongoDB schema did not automatically make an
+                existing database index unique. Correcting that issue helped
+                me understand the difference between application-level checks
+                and database-level enforcement.
+            </p>
+
+            <p>
+                Troubleshooting these problems, along with a Windows
+                file-permission issue during the final Angular build, gave me
+                more experience diagnosing errors and verifying solutions
+                instead of assuming that a successful-looking interface meant
+                the entire application was functioning correctly. Overall,
+                this enhancement increased my confidence in working with
+                existing software, making coordinated changes across multiple
+                components, and testing those changes systematically.
+                These are skills I expect to use as I continue working toward
+                a career in software engineering.
+            </p>
+        </section>
+
+        <section>
+            <h2>Continue Exploring</h2>
+
+            <a class="button" href="algorithms.html">
+                Next: Algorithms and Data Structures
+            </a>
+        </section>
+    </main>
+
+    <footer>
+        <p>Kyle Eastepp | CS 499 Computer Science Capstone</p>
+        <p>Southern New Hampshire University | 2026</p>
+    </footer>
+
+</body>
+</html>
