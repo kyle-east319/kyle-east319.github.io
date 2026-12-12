@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Databases | Kyle Eastepp</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header>
+        <h1>Databases</h1>
+        <p>Enhancement Three | Travlr Getaways</p>
+    </header>
+
+    <nav aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="code-review.html">Code Review</a>
+        <a href="software-engineering.html">Software Engineering</a>
+        <a href="algorithms.html">Algorithms</a>
+        <a href="databases.html" aria-current="page">Databases</a>
+        <a href="artifacts.html">Project Files</a>
+    </nav>
+
+    <main>
+        <section>
+            <h2>Enhancement Overview</h2>
+
+            <p><strong>Artifact:</strong> Travlr Getaways</p>
+            <p><strong>Original Course:</strong> CS 465 - Full Stack Development</p>
+            <p><strong>Enhancement:</strong> Reservation Management and Database Integrity</p>
+            <p><strong>Technologies:</strong> MongoDB, Mongoose, Node.js, Express.js, Postman</p>
+
+            <h3>Key Improvements</h3>
+
+            <ul>
+                <li>Developed a booking model associated with travel packages.</li>
+                <li>Implemented trip capacity and availability tracking.</li>
+                <li>Used MongoDB transactions to maintain data consistency.</li>
+                <li>Implemented reservation creation and cancellation operations.</li>
+                <li>Developed aggregation-based reservation reporting.</li>
+                <li>Tested authentication, input validation, and overbooking prevention.</li>
+            </ul>
+
+            <a class="button" href="artifacts.html">View Project Files</a>
+        </section>
+
+        <section>
+            <h2>Artifact Description</h2>
+
+            <p>
+                The artifact selected for this enhancement is Travlr Getaways,
+                a full-stack web application originally developed during the
+                CS 465: Full Stack Development course at Southern New Hampshire
+                University. The application was created using the MEAN stack,
+                which consists of MongoDB, Express.js, Angular, and Node.js.
+                Travlr Getaways allows users to view travel packages while
+                providing an administrative interface for managing trip
+                information. Although the original application demonstrated
+                basic database functionality through MongoDB, it had limited
+                capabilities for managing reservations and tracking available
+                spaces. For the third enhancement of my CS 499 ePortfolio,
+                I expanded the application's database functionality to support
+                booking management, capacity tracking, and reservation reporting.
+            </p>
+        </section>
+
+        <section>
+            <h2>Justification for Inclusion in the ePortfolio</h2>
+
+            <p>
+                I selected Travlr Getaways for my ePortfolio because it
+                demonstrates how I have progressed from developing a basic
+                full-stack application to implementing more advanced database
+                functionality. My interest in databases and working with
+                structured information made this enhancement particularly
+                relevant to my professional goals. The original application
+                allowed administrators to create, update, and delete travel
+                packages, but it did not provide a way to manage customer
+                bookings or track the number of available spaces. By expanding
+                the existing application rather than creating something
+                entirely new, I was able to demonstrate how database
+                improvements can address practical business needs while
+                building upon an established software system.
+            </p>
+
+            <p>
+                The database enhancement introduced a new booking model that
+                connects reservations to individual travel packages and tracks
+                the number of travelers associated with each booking. I also
+                expanded the trip model to track maximum capacity and reserved
+                spaces, allowing the application to calculate availability and
+                prevent overbooking. One of the most significant improvements
+                was implementing MongoDB transactions to ensure that creating
+                or canceling a reservation updates both the booking record and
+                the trip's capacity consistently. Additionally, I developed
+                an aggregation pipeline to generate booking summaries,
+                including confirmed and canceled reservations and the total
+                number of confirmed travelers. These improvements demonstrate
+                my ability to design related data models, maintain data
+                integrity, and retrieve meaningful information from a
+                database to support business operations.
+            </p>
+        </section>
+
+        <section>
+            <h2>Course Outcomes</h2>
+
+            <p>
+                The database enhancement helped me meet the course outcomes
+                I originally identified in my Module One plan, particularly
+                those involving computing techniques, algorithmic principles,
+                and security. Implementing MongoDB transactions required me
+                to consider how multiple database operations interact and
+                how to maintain consistent information when a reservation is
+                created or canceled. Developing the aggregation pipeline also
+                allowed me to apply database query techniques to organize and
+                summarize information for practical use. From a security
+                perspective, I incorporated input validation and protected
+                booking operations through authentication to reduce the risk
+                of unauthorized changes or invalid data. These improvements
+                strengthened my understanding of how database design,
+                application logic, and security work together to create a
+                more reliable software system.
+            </p>
+
+            <p>
+                I did not make any significant changes to my original
+                outcome-coverage plan because the enhancements were completed
+                as intended. Using Travlr Getaways for all three enhancements
+                allowed me to demonstrate different areas of computer science
+                within a single application. The software design and
+                engineering enhancement improved the application's structure
+                and validation, the algorithms and data structures enhancement
+                introduced trip searching and recommendations, and the
+                database enhancement added reservation management and
+                reporting. Together, these improvements demonstrate how
+                different areas of software development contribute to a
+                more complete and functional application.
+            </p>
+        </section>
+
+        <section>
+            <h2>Reflection on the Enhancement Process</h2>
+
+            <p>
+                Working on the database enhancement gave me a better
+                understanding of how much planning is involved in maintaining
+                accurate information across multiple database operations.
+                Before this enhancement, most of my experience with MongoDB
+                involved basic operations such as retrieving, adding,
+                updating, and deleting records. Implementing a reservation
+                system introduced additional considerations because creating
+                a booking affects both the reservation record and the
+                available capacity of a trip. I learned how database
+                transactions can help maintain consistency by treating
+                related operations as a single unit of work. This was
+                particularly valuable because it demonstrated how a database
+                can support real-world business requirements where inaccurate
+                information could create problems for both customers and
+                administrators.
+            </p>
+
+            <p>
+                One of the biggest challenges I encountered was configuring
+                MongoDB to support transactions. I initially had difficulty
+                getting the database environment configured correctly and
+                learned that MongoDB transactions require additional setup,
+                including configuring a replica set. Once that issue was
+                resolved, I was able to implement and test the booking and
+                cancellation processes. Testing different scenarios, including
+                invalid reservation information, overbooking attempts, and
+                repeated cancellations, helped me understand the importance
+                of anticipating situations that could compromise data
+                integrity. I also gained experience using MongoDB aggregation
+                to summarize reservation information rather than simply
+                retrieving individual records. Overall, this enhancement
+                improved my confidence in working with databases and
+                reinforced my interest in developing practical software
+                applications that solve real business problems.
+            </p>
+        </section>
+
+        <section>
+            <h2>Continue Exploring</h2>
+
+            <a class="button" href="algorithms.html">
+                Previous: Algorithms and Data Structures
+            </a>
+
+            <a class="button" href="artifacts.html">
+                Next: Project Files
+            </a>
+        </section>
+    </main>
+
+    <footer>
+        <p>Kyle Eastepp | CS 499 Computer Science Capstone</p>
+        <p>Southern New Hampshire University | 2026</p>
+    </footer>
+
+</body>
+</html>
